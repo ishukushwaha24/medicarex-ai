@@ -1,0 +1,17 @@
+# Render blueprint (review before use; this file does not deploy anything by itself).
+services:
+  - type: web
+    name: medicarex-ai
+    runtime: node
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false          # set in the Render dashboard, never in git
+      - key: TOKEN_SECRET
+        generateValue: true
+      - key: STAFF_ACCESS_CODE
+        sync: false          # change from the public demo code

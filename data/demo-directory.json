@@ -1,0 +1,7854 @@
+{
+ "generatedFrom": "public/index.html seed() - synthetic demo data",
+ "note": "Ages are minutes before the request time (simulated live feed).",
+ "hospitals": [
+  {
+   "id": "aiims",
+   "name": "AIIMS New Delhi",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "area": "Ansari Nagar",
+   "address": "Ansari Nagar, New Delhi 110029",
+   "h24": true,
+   "lat": 28.5672,
+   "lng": 77.21,
+   "ambulancePhone": "011 2659 4405",
+   "mainPhone": "011 2659 4706",
+   "publicBeds": 1956,
+   "beds": {
+    "ageMinutes": 17,
+    "wards": {
+     "Emergency": {
+      "total": 196,
+      "available": 69,
+      "occupied": 97,
+      "cleaning": 19,
+      "maintenance": 11
+     },
+     "ICU": {
+      "total": 235,
+      "available": 93,
+      "occupied": 111,
+      "cleaning": 18,
+      "maintenance": 13
+     },
+     "General Ward": {
+      "total": 1369,
+      "available": 460,
+      "occupied": 712,
+      "cleaning": 100,
+      "maintenance": 97
+     },
+     "Maternity": {
+      "total": 156,
+      "available": 49,
+      "occupied": 84,
+      "cleaning": 16,
+      "maintenance": 7
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 314,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 13,
+    "total": 8,
+    "available": 5,
+    "onDuty": 0,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "sgrh",
+   "name": "Sir Ganga Ram Hospital",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "area": "Rajinder Nagar",
+   "address": "Rajinder Nagar, New Delhi 110060",
+   "h24": false,
+   "lat": 28.6386,
+   "lng": 77.1899,
+   "ambulancePhone": null,
+   "mainPhone": "011 2575 0000",
+   "publicBeds": 675,
+   "beds": {
+    "ageMinutes": 5,
+    "wards": {
+     "Emergency": {
+      "total": 68,
+      "available": 26,
+      "occupied": 34,
+      "cleaning": 2,
+      "maintenance": 6
+     },
+     "ICU": {
+      "total": 81,
+      "available": 34,
+      "occupied": 36,
+      "cleaning": 6,
+      "maintenance": 5
+     },
+     "General Ward": {
+      "total": 472,
+      "available": 165,
+      "occupied": 243,
+      "cleaning": 39,
+      "maintenance": 25
+     },
+     "Maternity": {
+      "total": 54,
+      "available": 17,
+      "occupied": 33,
+      "cleaning": 1,
+      "maintenance": 3
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 172,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 5,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "apollo-d",
+   "name": "Apollo Hospital Indraprastha",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "area": "Sarita Vihar",
+   "address": "Sarita Vihar, Delhi Mathura Road, New Delhi 110076",
+   "h24": false,
+   "lat": 28.541,
+   "lng": 77.2833,
+   "ambulancePhone": null,
+   "mainPhone": "011 2692 5858",
+   "publicBeds": 650,
+   "beds": {
+    "ageMinutes": 33,
+    "wards": {
+     "Emergency": {
+      "total": 65,
+      "available": 23,
+      "occupied": 35,
+      "cleaning": 4,
+      "maintenance": 3
+     },
+     "ICU": {
+      "total": 78,
+      "available": 27,
+      "occupied": 39,
+      "cleaning": 7,
+      "maintenance": 5
+     },
+     "General Ward": {
+      "total": 455,
+      "available": 153,
+      "occupied": 249,
+      "cleaning": 24,
+      "maintenance": 29
+     },
+     "Maternity": {
+      "total": 52,
+      "available": 18,
+      "occupied": 26,
+      "cleaning": 6,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 99,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 6,
+    "total": 5,
+    "available": 3,
+    "onDuty": 2,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "max-p",
+   "name": "Max Super Speciality Hospital Patparganj",
+   "state": "Delhi",
+   "city": "East Delhi",
+   "area": "IP Extension",
+   "address": "108A, IP Extension, Patparganj, New Delhi 110092",
+   "h24": true,
+   "lat": 28.6295,
+   "lng": 77.305,
+   "ambulancePhone": "011 4055 4055",
+   "mainPhone": "011 4805 3391",
+   "publicBeds": 402,
+   "beds": {
+    "ageMinutes": 14,
+    "wards": {
+     "Emergency": {
+      "total": 40,
+      "available": 15,
+      "occupied": 20,
+      "cleaning": 1,
+      "maintenance": 4
+     },
+     "ICU": {
+      "total": 48,
+      "available": 14,
+      "occupied": 28,
+      "cleaning": 4,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 282,
+      "available": 97,
+      "occupied": 148,
+      "cleaning": 20,
+      "maintenance": 17
+     },
+     "Maternity": {
+      "total": 32,
+      "available": 5,
+      "occupied": 23,
+      "cleaning": 3,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 234,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 4,
+    "total": 5,
+    "available": 1,
+    "onDuty": 1,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "max-s",
+   "name": "Max Super Speciality Hospital Shalimar Bagh",
+   "state": "Delhi",
+   "city": "North Delhi",
+   "area": "Shalimar Bagh",
+   "address": "FC-50, C and D Block, Shalimar Bagh, New Delhi 110088",
+   "h24": true,
+   "lat": 28.7165,
+   "lng": 77.165,
+   "ambulancePhone": "011 4055 4055",
+   "mainPhone": "011 6642 2222",
+   "publicBeds": 280,
+   "beds": {
+    "ageMinutes": 37,
+    "wards": {
+     "Emergency": {
+      "total": 28,
+      "available": 9,
+      "occupied": 15,
+      "cleaning": 2,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 34,
+      "available": 12,
+      "occupied": 16,
+      "cleaning": 4,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 196,
+      "available": 76,
+      "occupied": 90,
+      "cleaning": 16,
+      "maintenance": 14
+     },
+     "Maternity": {
+      "total": 22,
+      "available": 5,
+      "occupied": 14,
+      "cleaning": 2,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 394,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 12,
+    "total": 5,
+    "available": 1,
+    "onDuty": 2,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "surya",
+   "name": "Surya Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Muradnagar",
+   "area": "ITS Muradnagar, Asalat Nagar",
+   "address": "ITS Muradnagar, Asalat Nagar, Muradnagar, Ghaziabad 201206",
+   "h24": true,
+   "lat": 28.779,
+   "lng": 77.498,
+   "ambulancePhone": "08193 989902",
+   "mainPhone": null,
+   "publicBeds": 100,
+   "beds": {
+    "ageMinutes": 12,
+    "wards": {
+     "Emergency": {
+      "total": 10,
+      "available": 4,
+      "occupied": 3,
+      "cleaning": 3,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 12,
+      "available": 3,
+      "occupied": 5,
+      "cleaning": 2,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 70,
+      "available": 21,
+      "occupied": 35,
+      "cleaning": 9,
+      "maintenance": 5
+     },
+     "Maternity": {
+      "total": 8,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 92,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 6,
+    "total": 5,
+    "available": 3,
+    "onDuty": 0,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "kanha",
+   "name": "Shree Kanha Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Muradnagar",
+   "area": "NH-58, Dundahera",
+   "address": "NH-58, Delhi-Meerut Expy, opp. pillar no. 596, Bhim Nagar, Nai Basti Dundahera, Muradnagar 201206",
+   "h24": false,
+   "lat": 28.76,
+   "lng": 77.475,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 5,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 8,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 4,
+      "occupied": 1,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 398,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 3,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "paras-m",
+   "name": "Paras Hospital, Modinagar",
+   "state": "Uttar Pradesh",
+   "city": "Modinagar",
+   "area": "Seema Enclave",
+   "address": "Seema Enclave, behind Axis Bank, Modinagar, Ghaziabad 201201",
+   "h24": false,
+   "lat": 28.834,
+   "lng": 77.576,
+   "ambulancePhone": "08445 860868",
+   "mainPhone": null,
+   "publicBeds": 20,
+   "beds": {
+    "ageMinutes": 38,
+    "wards": {
+     "Emergency": {
+      "total": 2,
+      "available": 0,
+      "occupied": 0,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 2,
+      "available": 0,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 2
+     },
+     "Maternity": {
+      "total": 2,
+      "available": 1,
+      "occupied": 1,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 72,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 7,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "manipal",
+   "name": "Manipal Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "NH-24, Hapur Road",
+   "address": "NH-24, Hapur Road, near Landcraft Golflinks, Ghaziabad 201002",
+   "h24": true,
+   "lat": 28.661,
+   "lng": 77.431,
+   "ambulancePhone": "0120 350 9000",
+   "mainPhone": "0120 353 5353",
+   "publicBeds": 100,
+   "beds": {
+    "ageMinutes": 5,
+    "wards": {
+     "Emergency": {
+      "total": 10,
+      "available": 3,
+      "occupied": 6,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 12,
+      "available": 5,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 70,
+      "available": 20,
+      "occupied": 38,
+      "cleaning": 6,
+      "maintenance": 6
+     },
+     "Maternity": {
+      "total": 8,
+      "available": 4,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 206,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 15,
+    "total": 5,
+    "available": 2,
+    "onDuty": 3,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "yashoda-i",
+   "name": "Yashoda Medicity",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Indirapuram",
+   "address": "Hospital Plot, Shakti Khand 2, Indirapuram, Ghaziabad 201014",
+   "h24": false,
+   "lat": 28.642,
+   "lng": 77.37,
+   "ambulancePhone": "88008 11811",
+   "mainPhone": "92666 10101",
+   "publicBeds": 625,
+   "beds": {
+    "ageMinutes": 40,
+    "wards": {
+     "Emergency": {
+      "total": 63,
+      "available": 24,
+      "occupied": 32,
+      "cleaning": 1,
+      "maintenance": 6
+     },
+     "ICU": {
+      "total": 75,
+      "available": 33,
+      "occupied": 35,
+      "cleaning": 2,
+      "maintenance": 5
+     },
+     "General Ward": {
+      "total": 437,
+      "available": 152,
+      "occupied": 222,
+      "cleaning": 37,
+      "maintenance": 26
+     },
+     "Maternity": {
+      "total": 50,
+      "available": 23,
+      "occupied": 24,
+      "cleaning": 1,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 141,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 17,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "yashoda-k",
+   "name": "Yashoda Super Speciality Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Kaushambi",
+   "address": "H-1, Kaushambi, Ghaziabad 201010",
+   "h24": false,
+   "lat": 28.645,
+   "lng": 77.323,
+   "ambulancePhone": "73964 91199",
+   "mainPhone": "0120 418 9500",
+   "publicBeds": 106,
+   "beds": {
+    "ageMinutes": 28,
+    "wards": {
+     "Emergency": {
+      "total": 11,
+      "available": 2,
+      "occupied": 7,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 13,
+      "available": 4,
+      "occupied": 8,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 74,
+      "available": 28,
+      "occupied": 37,
+      "cleaning": 6,
+      "maintenance": 3
+     },
+     "Maternity": {
+      "total": 8,
+      "available": 4,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 250,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 4,
+    "total": 5,
+    "available": 0,
+    "onDuty": 2,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "max-v",
+   "name": "Max Super Speciality Hospital Vaishali",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Vaishali",
+   "address": "W-3, Sector 1, near Radisson Blu, Vaishali, Ghaziabad 201012",
+   "h24": true,
+   "lat": 28.647,
+   "lng": 77.338,
+   "ambulancePhone": "011 4055 4055",
+   "mainPhone": "96434 07136",
+   "publicBeds": 370,
+   "beds": {
+    "ageMinutes": 26,
+    "wards": {
+     "Emergency": {
+      "total": 37,
+      "available": 12,
+      "occupied": 23,
+      "cleaning": 0,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 44,
+      "available": 12,
+      "occupied": 28,
+      "cleaning": 2,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 259,
+      "available": 105,
+      "occupied": 123,
+      "cleaning": 17,
+      "maintenance": 14
+     },
+     "Maternity": {
+      "total": 30,
+      "available": 13,
+      "occupied": 11,
+      "cleaning": 3,
+      "maintenance": 3
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 280,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 16,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "paras-v",
+   "name": "Paras Hospital, Vaishali",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Sector 4, Vaishali",
+   "address": "Plot 130, Kaling Marg, GDA Market, Sector 4, Vaishali, Ghaziabad 201010",
+   "h24": false,
+   "lat": 28.65,
+   "lng": 77.34,
+   "ambulancePhone": "0120 462 4160",
+   "mainPhone": null,
+   "publicBeds": 50,
+   "beds": {
+    "ageMinutes": 35,
+    "wards": {
+     "Emergency": {
+      "total": 5,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 4,
+      "occupied": 1,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 35,
+      "available": 8,
+      "occupied": 22,
+      "cleaning": 2,
+      "maintenance": 3
+     },
+     "Maternity": {
+      "total": 4,
+      "available": 0,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 228,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 24,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "lecrest",
+   "name": "Le Crest Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Vasundhara",
+   "address": "Budh Chowk, Sector 4, Vasundhara, Ghaziabad",
+   "h24": true,
+   "lat": 28.66,
+   "lng": 77.37,
+   "ambulancePhone": "95825 78821",
+   "mainPhone": "0120 472 3333",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 18,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 3,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 5,
+      "occupied": 5,
+      "cleaning": 3,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 0,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 121,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 30,
+    "total": 5,
+    "available": 1,
+    "onDuty": 1,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "metro-n",
+   "name": "Metro Hospital Noida",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 12",
+   "address": "X-1, Sector 12, Noida 201301",
+   "h24": false,
+   "lat": 28.596,
+   "lng": 77.35,
+   "ambulancePhone": "98108 55136",
+   "mainPhone": "0120 436 6666",
+   "publicBeds": 289,
+   "beds": {
+    "ageMinutes": 35,
+    "wards": {
+     "Emergency": {
+      "total": 29,
+      "available": 10,
+      "occupied": 10,
+      "cleaning": 6,
+      "maintenance": 3
+     },
+     "ICU": {
+      "total": 35,
+      "available": 14,
+      "occupied": 20,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 202,
+      "available": 75,
+      "occupied": 102,
+      "cleaning": 14,
+      "maintenance": 11
+     },
+     "Maternity": {
+      "total": 23,
+      "available": 8,
+      "occupied": 13,
+      "cleaning": 1,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 172,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 11,
+    "total": 5,
+    "available": 3,
+    "onDuty": 2,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "felix",
+   "name": "Felix Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 137",
+   "address": "Plot No. 5, Sector 137, Noida 201301",
+   "h24": false,
+   "lat": 28.5,
+   "lng": 77.4,
+   "ambulancePhone": "0120 305 0123",
+   "mainPhone": null,
+   "publicBeds": 250,
+   "beds": {
+    "ageMinutes": 8,
+    "wards": {
+     "Emergency": {
+      "total": 25,
+      "available": 6,
+      "occupied": 15,
+      "cleaning": 1,
+      "maintenance": 3
+     },
+     "ICU": {
+      "total": 30,
+      "available": 11,
+      "occupied": 14,
+      "cleaning": 3,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 175,
+      "available": 57,
+      "occupied": 88,
+      "cleaning": 19,
+      "maintenance": 11
+     },
+     "Maternity": {
+      "total": 20,
+      "available": 9,
+      "occupied": 10,
+      "cleaning": 0,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 308,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 28,
+    "total": 5,
+    "available": 0,
+    "onDuty": 3,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "yatharth-n",
+   "name": "Yatharth Super Speciality Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Noida",
+   "address": "Noida, Gautam Buddha Nagar",
+   "h24": false,
+   "lat": 28.59,
+   "lng": 77.36,
+   "ambulancePhone": "1800 330 0000",
+   "mainPhone": "0120 246 0000",
+   "publicBeds": 250,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 25,
+      "available": 11,
+      "occupied": 12,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 30,
+      "available": 8,
+      "occupied": 17,
+      "cleaning": 4,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 175,
+      "available": 64,
+      "occupied": 81,
+      "cleaning": 15,
+      "maintenance": 15
+     },
+     "Maternity": {
+      "total": 20,
+      "available": 4,
+      "occupied": 13,
+      "cleaning": 1,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 346,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 28,
+    "total": 5,
+    "available": 0,
+    "onDuty": 2,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "apollo-n",
+   "name": "Apollo Hospital Noida",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 26",
+   "address": "E-2, Sector 26, Noida 201301",
+   "h24": false,
+   "lat": 28.578,
+   "lng": 77.327,
+   "ambulancePhone": null,
+   "mainPhone": "0120 401 2000",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 6,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 1,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 4,
+      "occupied": 8,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 4,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 345,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "On leave"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 23,
+    "total": 5,
+    "available": 1,
+    "onDuty": 1,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "yatharth-gn",
+   "name": "Yatharth Hospital Noida Extension",
+   "state": "Uttar Pradesh",
+   "city": "Greater Noida",
+   "area": "Greater Noida West",
+   "address": "Noida Extension, Greater Noida West",
+   "h24": false,
+   "lat": 28.608,
+   "lng": 77.43,
+   "ambulancePhone": "88001 10086",
+   "mainPhone": "88001 10084",
+   "publicBeds": 450,
+   "beds": {
+    "ageMinutes": 37,
+    "wards": {
+     "Emergency": {
+      "total": 45,
+      "available": 16,
+      "occupied": 22,
+      "cleaning": 2,
+      "maintenance": 5
+     },
+     "ICU": {
+      "total": 54,
+      "available": 23,
+      "occupied": 26,
+      "cleaning": 2,
+      "maintenance": 3
+     },
+     "General Ward": {
+      "total": 315,
+      "available": 87,
+      "occupied": 177,
+      "cleaning": 26,
+      "maintenance": 25
+     },
+     "Maternity": {
+      "total": 36,
+      "available": 10,
+      "occupied": 20,
+      "cleaning": 4,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 173,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 26,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "anand",
+   "name": "Anand Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Meerut",
+   "area": "Garh Road",
+   "address": "A-1, Damodar Colony, Garh Road, near Medical College, Meerut 250002",
+   "h24": false,
+   "lat": 28.976,
+   "lng": 77.71,
+   "ambulancePhone": "0121 401 4800",
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 32,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 4,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 4,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 4,
+      "occupied": 7,
+      "cleaning": 1,
+      "maintenance": 2
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 111,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 9,
+    "total": 5,
+    "available": 2,
+    "onDuty": 0,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "madhu",
+   "name": "Madhu Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Hapur",
+   "area": "Kissanganj",
+   "address": "Kanhaiya Pura, Kissanganj, Hapur 245101",
+   "h24": false,
+   "lat": 28.73,
+   "lng": 77.78,
+   "ambulancePhone": "09319 726653",
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 26,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 5,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 5,
+      "occupied": 8,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 95,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "On leave"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 15,
+    "total": 5,
+    "available": 3,
+    "onDuty": 0,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "medanta",
+   "name": "Medanta The Medicity",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sector 38",
+   "address": "Sector 38, Gurugram 122001",
+   "h24": true,
+   "lat": 28.4395,
+   "lng": 77.0425,
+   "ambulancePhone": "1068",
+   "mainPhone": "88000 01068",
+   "publicBeds": 1600,
+   "beds": {
+    "ageMinutes": 32,
+    "wards": {
+     "Emergency": {
+      "total": 160,
+      "available": 52,
+      "occupied": 88,
+      "cleaning": 13,
+      "maintenance": 7
+     },
+     "ICU": {
+      "total": 192,
+      "available": 62,
+      "occupied": 112,
+      "cleaning": 10,
+      "maintenance": 8
+     },
+     "General Ward": {
+      "total": 1120,
+      "available": 401,
+      "occupied": 546,
+      "cleaning": 96,
+      "maintenance": 77
+     },
+     "Maternity": {
+      "total": 128,
+      "available": 45,
+      "occupied": 67,
+      "cleaning": 10,
+      "maintenance": 6
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 294,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 9,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "paras-g",
+   "name": "Paras Hospital Gurugram",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sushant Lok",
+   "address": "C-1, Sushant Lok Phase 1, Sector 43, Gurugram 122002",
+   "h24": true,
+   "lat": 28.459,
+   "lng": 77.075,
+   "ambulancePhone": "0124 458 5666",
+   "mainPhone": "0124 458 5555",
+   "publicBeds": 300,
+   "beds": {
+    "ageMinutes": 39,
+    "wards": {
+     "Emergency": {
+      "total": 30,
+      "available": 9,
+      "occupied": 16,
+      "cleaning": 2,
+      "maintenance": 3
+     },
+     "ICU": {
+      "total": 36,
+      "available": 14,
+      "occupied": 17,
+      "cleaning": 5,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 210,
+      "available": 58,
+      "occupied": 115,
+      "cleaning": 20,
+      "maintenance": 17
+     },
+     "Maternity": {
+      "total": 24,
+      "available": 7,
+      "occupied": 16,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 331,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 22,
+    "total": 5,
+    "available": 1,
+    "onDuty": 2,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "max-g",
+   "name": "Max Hospital Gurugram",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sushant Lok",
+   "address": "B-Block, Sushant Lok-I, opp. HUDA City Centre Metro, Gurugram 122001",
+   "h24": true,
+   "lat": 28.456,
+   "lng": 77.075,
+   "ambulancePhone": "011 4055 4055",
+   "mainPhone": "0124 662 3000",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 3,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 1,
+      "occupied": 7,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 1,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 8,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 347,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 9,
+    "total": 5,
+    "available": 4,
+    "onDuty": 1,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "park-g",
+   "name": "Park Hospital",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "South City 2, Sohna Road",
+   "address": "Q Block, South City 2, Sohna Road, Sector 47, Gurugram",
+   "h24": false,
+   "lat": 28.415,
+   "lng": 77.042,
+   "ambulancePhone": "75031 41435",
+   "mainPhone": "0124 490 0000",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 36,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 4,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 1,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 7,
+      "occupied": 5,
+      "cleaning": 0,
+      "maintenance": 2
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 224,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 23,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "artemis",
+   "name": "Artemis Hospital",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sector 51",
+   "address": "Sector 51, Gurugram 122001",
+   "h24": false,
+   "lat": 28.431,
+   "lng": 77.067,
+   "ambulancePhone": "011 7111 1011",
+   "mainPhone": "011 7111 1000",
+   "publicBeds": 400,
+   "beds": {
+    "ageMinutes": 39,
+    "wards": {
+     "Emergency": {
+      "total": 40,
+      "available": 19,
+      "occupied": 19,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 48,
+      "available": 16,
+      "occupied": 21,
+      "cleaning": 7,
+      "maintenance": 4
+     },
+     "General Ward": {
+      "total": 280,
+      "available": 109,
+      "occupied": 140,
+      "cleaning": 18,
+      "maintenance": 13
+     },
+     "Maternity": {
+      "total": 32,
+      "available": 10,
+      "occupied": 18,
+      "cleaning": 3,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 234,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 20,
+    "total": 5,
+    "available": 3,
+    "onDuty": 2,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "metro-f",
+   "name": "Metro Heart Institute",
+   "state": "Haryana",
+   "city": "Faridabad",
+   "area": "Sector 16A",
+   "address": "Sector 16A, Faridabad 121002",
+   "h24": true,
+   "lat": 28.412,
+   "lng": 77.308,
+   "ambulancePhone": "0129 427 7729",
+   "mainPhone": "99997 14000",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 15,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 5,
+      "occupied": 7,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 266,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 16,
+    "total": 5,
+    "available": 2,
+    "onDuty": 3,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "civil-f",
+   "name": "Civil Hospital Faridabad",
+   "state": "Haryana",
+   "city": "Faridabad",
+   "area": "Government hospital",
+   "address": "Faridabad, Haryana",
+   "h24": false,
+   "lat": 28.411,
+   "lng": 77.31,
+   "ambulancePhone": "0129 241 5623",
+   "mainPhone": "0129 221 0379",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 13,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 1,
+      "occupied": 6,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 5,
+      "occupied": 8,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 4,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 283,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 14,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "ujala",
+   "name": "Ujala Cygnus J.K. Hindu Hospital",
+   "state": "Haryana",
+   "city": "Sonipat",
+   "area": "Old Rohtak Road",
+   "address": "Old Rohtak Road, near Hindu College of Engineering, Industrial Area, Sonipat",
+   "h24": false,
+   "lat": 28.993,
+   "lng": 77.02,
+   "ambulancePhone": "91466 91466",
+   "mainPhone": "88180 02681",
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 15,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 5,
+      "occupied": 7,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 218,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 24,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "global-a",
+   "name": "Global Hospital Alwar",
+   "state": "Rajasthan",
+   "city": "Alwar",
+   "area": "Lajpat Nagar",
+   "address": "Plot No. 103, Lajpat Nagar, opp. Ford service station, Alwar 301001",
+   "h24": false,
+   "lat": 27.56,
+   "lng": 76.61,
+   "ambulancePhone": "0144 270 0104",
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 36,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 7,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 4,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 164,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 27,
+    "total": 5,
+    "available": 5,
+    "onDuty": 0,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "hariram",
+   "name": "Hari Ram Hospital",
+   "state": "Rajasthan",
+   "city": "Bhiwadi",
+   "area": "Alwar Bypass Road",
+   "address": "Bhiwadi Alwar Bypass Road, Bhiwadi, Alwar 301019",
+   "h24": false,
+   "lat": 28.21,
+   "lng": 76.86,
+   "ambulancePhone": "09414 013800",
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 25,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 9,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 3,
+      "occupied": 1,
+      "cleaning": 2,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 339,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 19,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "max-saket",
+   "name": "Max Super Speciality Hospital Saket",
+   "state": "Delhi",
+   "city": "South Delhi",
+   "area": "Saket",
+   "address": "Press Enclave Road, Saket, New Delhi",
+   "h24": false,
+   "lat": 28.528,
+   "lng": 77.213,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 530,
+   "beds": {
+    "ageMinutes": 17,
+    "wards": {
+     "Emergency": {
+      "total": 53,
+      "available": 12,
+      "occupied": 32,
+      "cleaning": 5,
+      "maintenance": 4
+     },
+     "ICU": {
+      "total": 64,
+      "available": 17,
+      "occupied": 38,
+      "cleaning": 6,
+      "maintenance": 3
+     },
+     "General Ward": {
+      "total": 371,
+      "available": 126,
+      "occupied": 196,
+      "cleaning": 28,
+      "maintenance": 21
+     },
+     "Maternity": {
+      "total": 42,
+      "available": 12,
+      "occupied": 20,
+      "cleaning": 5,
+      "maintenance": 5
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 371,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 18,
+    "total": 5,
+    "available": 1,
+    "onDuty": 4,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "fortis-okhla",
+   "name": "Fortis Escorts Heart Institute",
+   "state": "Delhi",
+   "city": "South Delhi",
+   "area": "Okhla",
+   "address": "Okhla Road, New Delhi",
+   "h24": false,
+   "lat": 28.561,
+   "lng": 77.276,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 310,
+   "beds": {
+    "ageMinutes": 19,
+    "wards": {
+     "Emergency": {
+      "total": 31,
+      "available": 10,
+      "occupied": 17,
+      "cleaning": 2,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 37,
+      "available": 13,
+      "occupied": 17,
+      "cleaning": 5,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 217,
+      "available": 73,
+      "occupied": 118,
+      "cleaning": 20,
+      "maintenance": 6
+     },
+     "Maternity": {
+      "total": 25,
+      "available": 7,
+      "occupied": 12,
+      "cleaning": 2,
+      "maintenance": 4
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 112,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "On leave"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 29,
+    "total": 5,
+    "available": 4,
+    "onDuty": 1,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "moolchand",
+   "name": "Moolchand Medcity",
+   "state": "Delhi",
+   "city": "South Delhi",
+   "area": "Lajpat Nagar",
+   "address": "Lala Lajpat Rai Marg, Lajpat Nagar, New Delhi",
+   "h24": false,
+   "lat": 28.569,
+   "lng": 77.235,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 1000,
+   "beds": {
+    "ageMinutes": 5,
+    "wards": {
+     "Emergency": {
+      "total": 100,
+      "available": 40,
+      "occupied": 53,
+      "cleaning": 5,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 120,
+      "available": 35,
+      "occupied": 74,
+      "cleaning": 3,
+      "maintenance": 8
+     },
+     "General Ward": {
+      "total": 700,
+      "available": 249,
+      "occupied": 372,
+      "cleaning": 45,
+      "maintenance": 34
+     },
+     "Maternity": {
+      "total": 80,
+      "available": 26,
+      "occupied": 41,
+      "cleaning": 8,
+      "maintenance": 5
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 171,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 20,
+    "total": 5,
+    "available": 0,
+    "onDuty": 2,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "safdarjung",
+   "name": "Safdarjung Hospital",
+   "state": "Delhi",
+   "city": "South Delhi",
+   "area": "Safdarjung",
+   "address": "Ansari Nagar West, Ring Road, New Delhi",
+   "h24": false,
+   "lat": 28.568,
+   "lng": 77.206,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 2994,
+   "beds": {
+    "ageMinutes": 25,
+    "wards": {
+     "Emergency": {
+      "total": 299,
+      "available": 100,
+      "occupied": 146,
+      "cleaning": 39,
+      "maintenance": 14
+     },
+     "ICU": {
+      "total": 359,
+      "available": 104,
+      "occupied": 198,
+      "cleaning": 38,
+      "maintenance": 19
+     },
+     "General Ward": {
+      "total": 2096,
+      "available": 730,
+      "occupied": 1069,
+      "cleaning": 166,
+      "maintenance": 131
+     },
+     "Maternity": {
+      "total": 240,
+      "available": 74,
+      "occupied": 133,
+      "cleaning": 13,
+      "maintenance": 20
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 158,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 29,
+    "total": 5,
+    "available": 3,
+    "onDuty": 0,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "rml",
+   "name": "Dr Ram Manohar Lohia Hospital",
+   "state": "Delhi",
+   "city": "Central Delhi",
+   "area": "Baba Kharak Singh Marg",
+   "address": "Baba Kharak Singh Marg, New Delhi",
+   "h24": false,
+   "lat": 28.626,
+   "lng": 77.2,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 1538,
+   "beds": {
+    "ageMinutes": 12,
+    "wards": {
+     "Emergency": {
+      "total": 154,
+      "available": 59,
+      "occupied": 72,
+      "cleaning": 12,
+      "maintenance": 11
+     },
+     "ICU": {
+      "total": 185,
+      "available": 62,
+      "occupied": 94,
+      "cleaning": 14,
+      "maintenance": 15
+     },
+     "General Ward": {
+      "total": 1076,
+      "available": 375,
+      "occupied": 555,
+      "cleaning": 82,
+      "maintenance": 64
+     },
+     "Maternity": {
+      "total": 123,
+      "available": 46,
+      "occupied": 66,
+      "cleaning": 6,
+      "maintenance": 5
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 189,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 20,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "loknayak",
+   "name": "Lok Nayak Hospital",
+   "state": "Delhi",
+   "city": "Central Delhi",
+   "area": "Delhi Gate",
+   "address": "Jawaharlal Nehru Marg, Delhi Gate, New Delhi",
+   "h24": false,
+   "lat": 28.643,
+   "lng": 77.238,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 2102,
+   "beds": {
+    "ageMinutes": 21,
+    "wards": {
+     "Emergency": {
+      "total": 210,
+      "available": 76,
+      "occupied": 104,
+      "cleaning": 15,
+      "maintenance": 15
+     },
+     "ICU": {
+      "total": 252,
+      "available": 85,
+      "occupied": 134,
+      "cleaning": 16,
+      "maintenance": 17
+     },
+     "General Ward": {
+      "total": 1472,
+      "available": 458,
+      "occupied": 769,
+      "cleaning": 135,
+      "maintenance": 110
+     },
+     "Maternity": {
+      "total": 168,
+      "available": 54,
+      "occupied": 95,
+      "cleaning": 12,
+      "maintenance": 7
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 161,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 30,
+    "total": 5,
+    "available": 1,
+    "onDuty": 3,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "lady-hardinge",
+   "name": "Lady Hardinge Medical College and Hospital",
+   "state": "Delhi",
+   "city": "Central Delhi",
+   "area": "Shaheed Bhagat Singh Marg",
+   "address": "Shaheed Bhagat Singh Marg, New Delhi",
+   "h24": false,
+   "lat": 28.633,
+   "lng": 77.215,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 1397,
+   "beds": {
+    "ageMinutes": 27,
+    "wards": {
+     "Emergency": {
+      "total": 140,
+      "available": 49,
+      "occupied": 71,
+      "cleaning": 10,
+      "maintenance": 10
+     },
+     "ICU": {
+      "total": 168,
+      "available": 54,
+      "occupied": 91,
+      "cleaning": 10,
+      "maintenance": 13
+     },
+     "General Ward": {
+      "total": 977,
+      "available": 317,
+      "occupied": 518,
+      "cleaning": 89,
+      "maintenance": 53
+     },
+     "Maternity": {
+      "total": 112,
+      "available": 47,
+      "occupied": 49,
+      "cleaning": 7,
+      "maintenance": 9
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 356,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 29,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "ddu",
+   "name": "Deen Dayal Upadhyay Hospital",
+   "state": "Delhi",
+   "city": "West Delhi",
+   "area": "Hari Nagar",
+   "address": "Hari Nagar, New Delhi",
+   "h24": false,
+   "lat": 28.629,
+   "lng": 77.113,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 640,
+   "beds": {
+    "ageMinutes": 4,
+    "wards": {
+     "Emergency": {
+      "total": 64,
+      "available": 27,
+      "occupied": 32,
+      "cleaning": 1,
+      "maintenance": 4
+     },
+     "ICU": {
+      "total": 77,
+      "available": 30,
+      "occupied": 37,
+      "cleaning": 5,
+      "maintenance": 5
+     },
+     "General Ward": {
+      "total": 448,
+      "available": 149,
+      "occupied": 230,
+      "cleaning": 34,
+      "maintenance": 35
+     },
+     "Maternity": {
+      "total": 51,
+      "available": 13,
+      "occupied": 29,
+      "cleaning": 7,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 280,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 28,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "venkateshwar",
+   "name": "Venkateshwar Hospital",
+   "state": "Delhi",
+   "city": "West Delhi",
+   "area": "Dwarka",
+   "address": "Sector 18A, Dwarka, New Delhi",
+   "h24": false,
+   "lat": 28.589,
+   "lng": 77.045,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 325,
+   "beds": {
+    "ageMinutes": 13,
+    "wards": {
+     "Emergency": {
+      "total": 33,
+      "available": 13,
+      "occupied": 17,
+      "cleaning": 2,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 39,
+      "available": 17,
+      "occupied": 15,
+      "cleaning": 2,
+      "maintenance": 5
+     },
+     "General Ward": {
+      "total": 227,
+      "available": 81,
+      "occupied": 113,
+      "cleaning": 23,
+      "maintenance": 10
+     },
+     "Maternity": {
+      "total": 26,
+      "available": 11,
+      "occupied": 10,
+      "cleaning": 4,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 205,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 22,
+    "total": 5,
+    "available": 2,
+    "onDuty": 2,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "manipal-dw",
+   "name": "Manipal Hospital Dwarka",
+   "state": "Delhi",
+   "city": "West Delhi",
+   "area": "Dwarka",
+   "address": "Sector 6, Dwarka, New Delhi",
+   "h24": false,
+   "lat": 28.599,
+   "lng": 77.06,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 380,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 38,
+      "available": 16,
+      "occupied": 18,
+      "cleaning": 2,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 46,
+      "available": 14,
+      "occupied": 26,
+      "cleaning": 3,
+      "maintenance": 3
+     },
+     "General Ward": {
+      "total": 266,
+      "available": 100,
+      "occupied": 129,
+      "cleaning": 28,
+      "maintenance": 9
+     },
+     "Maternity": {
+      "total": 30,
+      "available": 11,
+      "occupied": 14,
+      "cleaning": 5,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 209,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 22,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "aakash",
+   "name": "Aakash Healthcare",
+   "state": "Delhi",
+   "city": "West Delhi",
+   "area": "Dwarka",
+   "address": "Sector 3, Dwarka, New Delhi",
+   "h24": false,
+   "lat": 28.597,
+   "lng": 77.05,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 230,
+   "beds": {
+    "ageMinutes": 22,
+    "wards": {
+     "Emergency": {
+      "total": 23,
+      "available": 7,
+      "occupied": 12,
+      "cleaning": 2,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 28,
+      "available": 8,
+      "occupied": 16,
+      "cleaning": 1,
+      "maintenance": 3
+     },
+     "General Ward": {
+      "total": 161,
+      "available": 52,
+      "occupied": 85,
+      "cleaning": 15,
+      "maintenance": 9
+     },
+     "Maternity": {
+      "total": 18,
+      "available": 8,
+      "occupied": 10,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 265,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 27,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "jaipur-golden",
+   "name": "Jaipur Golden Hospital",
+   "state": "Delhi",
+   "city": "North Delhi",
+   "area": "Rohini",
+   "address": "Sector 3, Rohini, New Delhi",
+   "h24": false,
+   "lat": 28.701,
+   "lng": 77.103,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 4,
+      "occupied": 9,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 364,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 29,
+    "total": 5,
+    "available": 4,
+    "onDuty": 1,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "bsa",
+   "name": "Dr Baba Saheb Ambedkar Hospital",
+   "state": "Delhi",
+   "city": "North Delhi",
+   "area": "Rohini",
+   "address": "Sector 6, Rohini, New Delhi",
+   "h24": false,
+   "lat": 28.712,
+   "lng": 77.117,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 500,
+   "beds": {
+    "ageMinutes": 15,
+    "wards": {
+     "Emergency": {
+      "total": 50,
+      "available": 13,
+      "occupied": 32,
+      "cleaning": 0,
+      "maintenance": 5
+     },
+     "ICU": {
+      "total": 60,
+      "available": 15,
+      "occupied": 34,
+      "cleaning": 7,
+      "maintenance": 4
+     },
+     "General Ward": {
+      "total": 350,
+      "available": 124,
+      "occupied": 179,
+      "cleaning": 32,
+      "maintenance": 15
+     },
+     "Maternity": {
+      "total": 40,
+      "available": 9,
+      "occupied": 29,
+      "cleaning": 2,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 240,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 23,
+    "total": 5,
+    "available": 4,
+    "onDuty": 1,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "fortis-sb",
+   "name": "Fortis Hospital Shalimar Bagh",
+   "state": "Delhi",
+   "city": "North Delhi",
+   "area": "Shalimar Bagh",
+   "address": "A Block, Shalimar Bagh, New Delhi",
+   "h24": false,
+   "lat": 28.715,
+   "lng": 77.161,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 150,
+   "beds": {
+    "ageMinutes": 10,
+    "wards": {
+     "Emergency": {
+      "total": 15,
+      "available": 7,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 4
+     },
+     "ICU": {
+      "total": 18,
+      "available": 8,
+      "occupied": 7,
+      "cleaning": 1,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 105,
+      "available": 35,
+      "occupied": 55,
+      "cleaning": 7,
+      "maintenance": 8
+     },
+     "Maternity": {
+      "total": 12,
+      "available": 4,
+      "occupied": 6,
+      "cleaning": 2,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 306,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 5,
+    "total": 5,
+    "available": 2,
+    "onDuty": 2,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "gtb",
+   "name": "Guru Teg Bahadur Hospital",
+   "state": "Delhi",
+   "city": "East Delhi",
+   "area": "Dilshad Garden",
+   "address": "Dilshad Garden, New Delhi",
+   "h24": false,
+   "lat": 28.684,
+   "lng": 77.309,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 1571,
+   "beds": {
+    "ageMinutes": 17,
+    "wards": {
+     "Emergency": {
+      "total": 157,
+      "available": 68,
+      "occupied": 71,
+      "cleaning": 12,
+      "maintenance": 6
+     },
+     "ICU": {
+      "total": 189,
+      "available": 66,
+      "occupied": 103,
+      "cleaning": 14,
+      "maintenance": 6
+     },
+     "General Ward": {
+      "total": 1099,
+      "available": 340,
+      "occupied": 595,
+      "cleaning": 90,
+      "maintenance": 74
+     },
+     "Maternity": {
+      "total": 126,
+      "available": 39,
+      "occupied": 66,
+      "cleaning": 13,
+      "maintenance": 8
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 252,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 21,
+    "total": 5,
+    "available": 2,
+    "onDuty": 2,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "metro-pv",
+   "name": "Metro Hospital Preet Vihar",
+   "state": "Delhi",
+   "city": "East Delhi",
+   "area": "Preet Vihar",
+   "address": "Preet Vihar, New Delhi",
+   "h24": false,
+   "lat": 28.641,
+   "lng": 77.294,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 25,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 4,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 4,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 6,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 228,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 27,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "santosh",
+   "name": "Santosh Medical College Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Pratap Vihar",
+   "address": "Pratap Vihar, Ghaziabad",
+   "h24": false,
+   "lat": 28.688,
+   "lng": 77.435,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 5,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 4,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 0,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 2
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 151,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 24,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "yashoda-nn",
+   "name": "Yashoda Hospital Nehru Nagar",
+   "state": "Uttar Pradesh",
+   "city": "Ghaziabad",
+   "area": "Nehru Nagar",
+   "address": "Nehru Nagar, Ghaziabad",
+   "h24": false,
+   "lat": 28.672,
+   "lng": 77.44,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 306,
+   "beds": {
+    "ageMinutes": 30,
+    "wards": {
+     "Emergency": {
+      "total": 31,
+      "available": 8,
+      "occupied": 13,
+      "cleaning": 4,
+      "maintenance": 6
+     },
+     "ICU": {
+      "total": 37,
+      "available": 19,
+      "occupied": 14,
+      "cleaning": 1,
+      "maintenance": 3
+     },
+     "General Ward": {
+      "total": 214,
+      "available": 71,
+      "occupied": 113,
+      "cleaning": 18,
+      "maintenance": 12
+     },
+     "Maternity": {
+      "total": 24,
+      "available": 4,
+      "occupied": 16,
+      "cleaning": 4,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 355,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 10,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "fortis-n",
+   "name": "Fortis Hospital Noida",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 62",
+   "address": "Sector 62, Noida",
+   "h24": false,
+   "lat": 28.619,
+   "lng": 77.364,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 236,
+   "beds": {
+    "ageMinutes": 29,
+    "wards": {
+     "Emergency": {
+      "total": 24,
+      "available": 11,
+      "occupied": 12,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 28,
+      "available": 9,
+      "occupied": 17,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 165,
+      "available": 50,
+      "occupied": 89,
+      "cleaning": 17,
+      "maintenance": 9
+     },
+     "Maternity": {
+      "total": 19,
+      "available": 6,
+      "occupied": 11,
+      "cleaning": 2,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 204,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 6,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "jaypee",
+   "name": "Jaypee Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 128",
+   "address": "Sector 128, Noida",
+   "h24": false,
+   "lat": 28.513,
+   "lng": 77.372,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 525,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 53,
+      "available": 12,
+      "occupied": 34,
+      "cleaning": 4,
+      "maintenance": 3
+     },
+     "ICU": {
+      "total": 63,
+      "available": 18,
+      "occupied": 35,
+      "cleaning": 6,
+      "maintenance": 4
+     },
+     "General Ward": {
+      "total": 367,
+      "available": 127,
+      "occupied": 180,
+      "cleaning": 34,
+      "maintenance": 26
+     },
+     "Maternity": {
+      "total": 42,
+      "available": 14,
+      "occupied": 23,
+      "cleaning": 2,
+      "maintenance": 3
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 315,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 14,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "kailash-n",
+   "name": "Kailash Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 27",
+   "address": "Sector 27, Noida",
+   "h24": false,
+   "lat": 28.581,
+   "lng": 77.334,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 325,
+   "beds": {
+    "ageMinutes": 39,
+    "wards": {
+     "Emergency": {
+      "total": 33,
+      "available": 7,
+      "occupied": 20,
+      "cleaning": 4,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 39,
+      "available": 10,
+      "occupied": 22,
+      "cleaning": 6,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 227,
+      "available": 74,
+      "occupied": 120,
+      "cleaning": 16,
+      "maintenance": 17
+     },
+     "Maternity": {
+      "total": 26,
+      "available": 10,
+      "occupied": 9,
+      "cleaning": 6,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 275,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "On leave"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 19,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "dist-noida",
+   "name": "District Hospital Noida",
+   "state": "Uttar Pradesh",
+   "city": "Noida",
+   "area": "Sector 39",
+   "address": "Sector 39, Noida",
+   "h24": false,
+   "lat": 28.57,
+   "lng": 77.34,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 6,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 3,
+      "occupied": 5,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 3,
+      "occupied": 9,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 118,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 29,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "sharda",
+   "name": "Sharda Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Greater Noida",
+   "area": "Knowledge Park III",
+   "address": "Knowledge Park III, Greater Noida",
+   "h24": false,
+   "lat": 28.473,
+   "lng": 77.48,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 900,
+   "beds": {
+    "ageMinutes": 4,
+    "wards": {
+     "Emergency": {
+      "total": 90,
+      "available": 26,
+      "occupied": 50,
+      "cleaning": 8,
+      "maintenance": 6
+     },
+     "ICU": {
+      "total": 108,
+      "available": 41,
+      "occupied": 55,
+      "cleaning": 6,
+      "maintenance": 6
+     },
+     "General Ward": {
+      "total": 630,
+      "available": 204,
+      "occupied": 341,
+      "cleaning": 54,
+      "maintenance": 31
+     },
+     "Maternity": {
+      "total": 72,
+      "available": 25,
+      "occupied": 32,
+      "cleaning": 8,
+      "maintenance": 7
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 325,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 30,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "gims",
+   "name": "Government Institute of Medical Sciences (GIMS)",
+   "state": "Uttar Pradesh",
+   "city": "Greater Noida",
+   "area": "Knowledge Park V",
+   "address": "Knowledge Park V, Greater Noida",
+   "h24": false,
+   "lat": 28.474,
+   "lng": 77.508,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 500,
+   "beds": {
+    "ageMinutes": 19,
+    "wards": {
+     "Emergency": {
+      "total": 50,
+      "available": 17,
+      "occupied": 22,
+      "cleaning": 5,
+      "maintenance": 6
+     },
+     "ICU": {
+      "total": 60,
+      "available": 26,
+      "occupied": 25,
+      "cleaning": 8,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 350,
+      "available": 122,
+      "occupied": 183,
+      "cleaning": 26,
+      "maintenance": 19
+     },
+     "Maternity": {
+      "total": 40,
+      "available": 15,
+      "occupied": 17,
+      "cleaning": 5,
+      "maintenance": 3
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 187,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "On leave"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 3,
+    "total": 5,
+    "available": 3,
+    "onDuty": 0,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "subharti",
+   "name": "Subharti Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Meerut",
+   "area": "NH-58",
+   "address": "NH-58, Meerut",
+   "h24": false,
+   "lat": 29.053,
+   "lng": 77.702,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 938,
+   "beds": {
+    "ageMinutes": 23,
+    "wards": {
+     "Emergency": {
+      "total": 94,
+      "available": 37,
+      "occupied": 42,
+      "cleaning": 6,
+      "maintenance": 9
+     },
+     "ICU": {
+      "total": 113,
+      "available": 40,
+      "occupied": 53,
+      "cleaning": 12,
+      "maintenance": 8
+     },
+     "General Ward": {
+      "total": 656,
+      "available": 237,
+      "occupied": 323,
+      "cleaning": 58,
+      "maintenance": 38
+     },
+     "Maternity": {
+      "total": 75,
+      "available": 25,
+      "occupied": 40,
+      "cleaning": 6,
+      "maintenance": 4
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 85,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 16,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "llrm",
+   "name": "LLRM Medical College Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Meerut",
+   "area": "Garh Road",
+   "address": "Garh Road, Meerut",
+   "h24": false,
+   "lat": 28.976,
+   "lng": 77.718,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 20,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 6,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 263,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 25,
+    "total": 5,
+    "available": 4,
+    "onDuty": 0,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "lokpriya",
+   "name": "Lokpriya Hospital",
+   "state": "Uttar Pradesh",
+   "city": "Meerut",
+   "area": "Meerut",
+   "address": "Meerut",
+   "h24": false,
+   "lat": 28.97,
+   "lng": 77.72,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 150,
+   "beds": {
+    "ageMinutes": 8,
+    "wards": {
+     "Emergency": {
+      "total": 15,
+      "available": 3,
+      "occupied": 8,
+      "cleaning": 0,
+      "maintenance": 4
+     },
+     "ICU": {
+      "total": 18,
+      "available": 5,
+      "occupied": 8,
+      "cleaning": 4,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 105,
+      "available": 50,
+      "occupied": 47,
+      "cleaning": 6,
+      "maintenance": 2
+     },
+     "Maternity": {
+      "total": 12,
+      "available": 5,
+      "occupied": 6,
+      "cleaning": 0,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 233,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 29,
+    "total": 5,
+    "available": 2,
+    "onDuty": 0,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "fortis-fmri",
+   "name": "Fortis Memorial Research Institute",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sector 44",
+   "address": "Sector 44, Gurugram",
+   "h24": false,
+   "lat": 28.451,
+   "lng": 77.072,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 311,
+   "beds": {
+    "ageMinutes": 19,
+    "wards": {
+     "Emergency": {
+      "total": 31,
+      "available": 11,
+      "occupied": 12,
+      "cleaning": 4,
+      "maintenance": 4
+     },
+     "ICU": {
+      "total": 37,
+      "available": 13,
+      "occupied": 22,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 218,
+      "available": 78,
+      "occupied": 107,
+      "cleaning": 23,
+      "maintenance": 10
+     },
+     "Maternity": {
+      "total": 25,
+      "available": 11,
+      "occupied": 12,
+      "cleaning": 0,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 235,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 11,
+    "total": 5,
+    "available": 3,
+    "onDuty": 0,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "columbia-g",
+   "name": "Columbia Asia Hospital Gurugram",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Palam Vihar",
+   "address": "Palam Vihar, Gurugram",
+   "h24": false,
+   "lat": 28.503,
+   "lng": 77.029,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 23,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 7,
+      "occupied": 6,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 391,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 14,
+    "total": 5,
+    "available": 1,
+    "onDuty": 3,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "narayana-g",
+   "name": "Narayana Superspeciality Hospital",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sector 28",
+   "address": "Sector 28, Gurugram",
+   "h24": false,
+   "lat": 28.468,
+   "lng": 77.087,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 211,
+   "beds": {
+    "ageMinutes": 25,
+    "wards": {
+     "Emergency": {
+      "total": 21,
+      "available": 6,
+      "occupied": 12,
+      "cleaning": 2,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 25,
+      "available": 7,
+      "occupied": 15,
+      "cleaning": 2,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 148,
+      "available": 54,
+      "occupied": 75,
+      "cleaning": 10,
+      "maintenance": 9
+     },
+     "Maternity": {
+      "total": 17,
+      "available": 8,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 3
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 309,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 22,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "civil-g",
+   "name": "Civil Hospital Gurugram",
+   "state": "Haryana",
+   "city": "Gurugram",
+   "area": "Sector 10",
+   "address": "Sector 10, Gurugram",
+   "h24": false,
+   "lat": 28.471,
+   "lng": 77.023,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 200,
+   "beds": {
+    "ageMinutes": 39,
+    "wards": {
+     "Emergency": {
+      "total": 20,
+      "available": 6,
+      "occupied": 11,
+      "cleaning": 1,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 24,
+      "available": 10,
+      "occupied": 13,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 140,
+      "available": 52,
+      "occupied": 63,
+      "cleaning": 15,
+      "maintenance": 10
+     },
+     "Maternity": {
+      "total": 16,
+      "available": 4,
+      "occupied": 10,
+      "cleaning": 0,
+      "maintenance": 2
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 219,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 23,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "fortis-f",
+   "name": "Fortis Escorts Hospital Faridabad",
+   "state": "Haryana",
+   "city": "Faridabad",
+   "area": "Sector 16",
+   "address": "Sector 16, Faridabad",
+   "h24": false,
+   "lat": 28.4,
+   "lng": 77.317,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 210,
+   "beds": {
+    "ageMinutes": 24,
+    "wards": {
+     "Emergency": {
+      "total": 21,
+      "available": 5,
+      "occupied": 13,
+      "cleaning": 2,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 25,
+      "available": 14,
+      "occupied": 8,
+      "cleaning": 1,
+      "maintenance": 2
+     },
+     "General Ward": {
+      "total": 147,
+      "available": 54,
+      "occupied": 76,
+      "cleaning": 9,
+      "maintenance": 8
+     },
+     "Maternity": {
+      "total": 17,
+      "available": 7,
+      "occupied": 8,
+      "cleaning": 2,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 383,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 25,
+    "total": 5,
+    "available": 1,
+    "onDuty": 2,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "aims-f",
+   "name": "Asian Institute of Medical Sciences",
+   "state": "Haryana",
+   "city": "Faridabad",
+   "area": "Sector 21A",
+   "address": "Sector 21A, Faridabad",
+   "h24": false,
+   "lat": 28.43,
+   "lng": 77.307,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 36,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 4,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 1,
+      "occupied": 5,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 4,
+      "cleaning": 1,
+      "maintenance": 3
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 0,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 3
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 285,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 18,
+    "total": 5,
+    "available": 2,
+    "onDuty": 2,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "qrg",
+   "name": "QRG Health City",
+   "state": "Haryana",
+   "city": "Faridabad",
+   "area": "Sector 16",
+   "address": "Sector 16, Faridabad",
+   "h24": false,
+   "lat": 28.409,
+   "lng": 77.319,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 9,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 5,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 6,
+      "occupied": 8,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 315,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 21,
+    "total": 5,
+    "available": 2,
+    "onDuty": 2,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "civil-s",
+   "name": "Civil Hospital Sonipat",
+   "state": "Haryana",
+   "city": "Sonipat",
+   "area": "Sonipat",
+   "address": "Sonipat",
+   "h24": false,
+   "lat": 28.993,
+   "lng": 77.015,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 32,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 6,
+      "available": 3,
+      "occupied": 2,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 5,
+      "occupied": 7,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 4,
+      "occupied": 2,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 376,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 11,
+    "total": 5,
+    "available": 1,
+    "onDuty": 2,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "pgims",
+   "name": "Pt. B.D. Sharma PGIMS",
+   "state": "Haryana",
+   "city": "Rohtak",
+   "area": "Rohtak",
+   "address": "Rohtak",
+   "h24": false,
+   "lat": 28.891,
+   "lng": 76.592,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 1597,
+   "beds": {
+    "ageMinutes": 30,
+    "wards": {
+     "Emergency": {
+      "total": 160,
+      "available": 54,
+      "occupied": 79,
+      "cleaning": 15,
+      "maintenance": 12
+     },
+     "ICU": {
+      "total": 192,
+      "available": 75,
+      "occupied": 99,
+      "cleaning": 9,
+      "maintenance": 9
+     },
+     "General Ward": {
+      "total": 1117,
+      "available": 342,
+      "occupied": 607,
+      "cleaning": 96,
+      "maintenance": 72
+     },
+     "Maternity": {
+      "total": 128,
+      "available": 30,
+      "occupied": 80,
+      "cleaning": 9,
+      "maintenance": 9
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 297,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 18,
+    "total": 5,
+    "available": 2,
+    "onDuty": 3,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "aiims-j",
+   "name": "AIIMS Jhajjar",
+   "state": "Haryana",
+   "city": "Jhajjar",
+   "area": "Badsa",
+   "address": "Badsa, Jhajjar",
+   "h24": false,
+   "lat": 28.62,
+   "lng": 76.65,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 38,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 4,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 1,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 3,
+      "occupied": 8,
+      "cleaning": 2,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 2,
+      "occupied": 4,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 68,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 13,
+    "total": 5,
+    "available": 2,
+    "onDuty": 1,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "civil-b",
+   "name": "Civil Hospital Bahadurgarh",
+   "state": "Haryana",
+   "city": "Bahadurgarh",
+   "area": "Bahadurgarh",
+   "address": "Bahadurgarh, Jhajjar",
+   "h24": false,
+   "lat": 28.692,
+   "lng": 76.93,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 15,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 2,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 0,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 7,
+      "occupied": 5,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 2,
+      "occupied": 2,
+      "cleaning": 2,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 387,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 30,
+    "total": 5,
+    "available": 1,
+    "onDuty": 2,
+    "maintenance": 2
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "kcgmc",
+   "name": "Kalpana Chawla Government Medical College Hospital",
+   "state": "Haryana",
+   "city": "Karnal",
+   "area": "Karnal",
+   "address": "Karnal",
+   "h24": false,
+   "lat": 29.67,
+   "lng": 76.99,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": 536,
+   "beds": {
+    "ageMinutes": 26,
+    "wards": {
+     "Emergency": {
+      "total": 54,
+      "available": 19,
+      "occupied": 24,
+      "cleaning": 9,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 64,
+      "available": 24,
+      "occupied": 35,
+      "cleaning": 2,
+      "maintenance": 3
+     },
+     "General Ward": {
+      "total": 375,
+      "available": 133,
+      "occupied": 181,
+      "cleaning": 34,
+      "maintenance": 27
+     },
+     "Maternity": {
+      "total": 43,
+      "available": 16,
+      "occupied": 21,
+      "cleaning": 5,
+      "maintenance": 1
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 187,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "Available"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "Available"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 20,
+    "total": 5,
+    "available": 3,
+    "onDuty": 1,
+    "maintenance": 1
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "civil-k",
+   "name": "Civil Hospital Karnal",
+   "state": "Haryana",
+   "city": "Karnal",
+   "area": "Karnal",
+   "address": "Karnal",
+   "h24": false,
+   "lat": 29.69,
+   "lng": 76.985,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 39,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 3,
+      "occupied": 3,
+      "cleaning": 2,
+      "maintenance": 0
+     },
+     "ICU": {
+      "total": 6,
+      "available": 0,
+      "occupied": 3,
+      "cleaning": 3,
+      "maintenance": 0
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 2,
+      "occupied": 9,
+      "cleaning": 2,
+      "maintenance": 1
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 2,
+      "occupied": 3,
+      "cleaning": 1,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 304,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "On leave"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "In surgery"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "In surgery"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 26,
+    "total": 5,
+    "available": 4,
+    "onDuty": 1,
+    "maintenance": 0
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  },
+  {
+   "id": "rgggh",
+   "name": "Rajiv Gandhi Government General Hospital",
+   "state": "Rajasthan",
+   "city": "Alwar",
+   "area": "Alwar",
+   "address": "Alwar",
+   "h24": false,
+   "lat": 27.565,
+   "lng": 76.626,
+   "ambulancePhone": null,
+   "mainPhone": null,
+   "publicBeds": null,
+   "beds": {
+    "ageMinutes": 40,
+    "wards": {
+     "Emergency": {
+      "total": 8,
+      "available": 1,
+      "occupied": 5,
+      "cleaning": 0,
+      "maintenance": 2
+     },
+     "ICU": {
+      "total": 6,
+      "available": 4,
+      "occupied": 0,
+      "cleaning": 1,
+      "maintenance": 1
+     },
+     "General Ward": {
+      "total": 14,
+      "available": 4,
+      "occupied": 6,
+      "cleaning": 1,
+      "maintenance": 3
+     },
+     "Maternity": {
+      "total": 6,
+      "available": 1,
+      "occupied": 5,
+      "cleaning": 0,
+      "maintenance": 0
+     }
+    }
+   },
+   "doctors": {
+    "ageMinutes": 88,
+    "list": [
+     {
+      "specialty": "Emergency Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Cardiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Orthopaedics",
+      "status": "Available"
+     },
+     {
+      "specialty": "Paediatrics",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Medicine",
+      "status": "Available"
+     },
+     {
+      "specialty": "Radiology",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Obstetrics and Gynaecology",
+      "status": "Available"
+     },
+     {
+      "specialty": "Anaesthesia",
+      "status": "Available"
+     },
+     {
+      "specialty": "General Surgery",
+      "status": "On leave"
+     },
+     {
+      "specialty": "Pathology",
+      "status": "On leave"
+     }
+    ]
+   },
+   "ambulances": {
+    "ageMinutes": 11,
+    "total": 5,
+    "available": 1,
+    "onDuty": 1,
+    "maintenance": 3
+   },
+   "facilities": [
+    "Emergency",
+    "OPD",
+    "Radiology",
+    "Laboratory",
+    "Pharmacy",
+    "ICU",
+    "Maternity",
+    "Blood Bank"
+   ]
+  }
+ ]
+}
